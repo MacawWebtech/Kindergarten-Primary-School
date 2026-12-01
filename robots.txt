@@ -1,0 +1,7 @@
+# SunnyRoots School: robots.txt
+User-agent: *
+Allow: /
+Disallow: /pages/parent-dashboard.html
+
+# Replace with your real domain
+Sitemap: https://www.example.com/sitemap.xml
